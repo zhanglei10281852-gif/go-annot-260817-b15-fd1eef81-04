@@ -55,7 +55,7 @@ func New(s *store.Store, inputPath, configPath, outputDir string) *Pipeline {
 
 // SetFocusCountries overrides the default focus countries for comparison.
 func (p *Pipeline) SetFocusCountries(countries []string) {
-	p.focusCountries = countries
+	p.focusCountries = append([]string(nil), countries...)
 }
 
 // Run executes the full pipeline, resuming from the latest checkpoint if one
